@@ -768,5 +768,27 @@
     "effSt": "",
     "ind": "",
     "firm": ""
+  },
+  {
+    "t": "MELROSE INDUSTRIES PLC",
+    "sec": "Aerospace & Defence",
+    "st": "Indicative offer",
+    "b": "ADVENT INTERNATIONAL / BAIN CAPITAL",
+    "start": "09-12-2026",
+    "offer": "700p",
+    "v": 8723,
+    "prem": 25,
+    "pusu": "06-01-2027",
+    "pusuExt": "0",
+    "hf": 0,
+    "hfC": "no change",
+    "com": "Possible cash offer from a consortium of Advent International and Bain Capital of 700p per share plus the right to a final dividend for 2026 of up to 5.4p per share (total value of up to 705.4p). The Board would be minded to recommend an offer on these financial terms and has given the Consortium access to confirmatory due diligence. The proposal follows a number of earlier proposals from the Consortium.",
+    "meet": "",
+    "sanc": "",
+    "unc": "",
+    "eff": "",
+    "effSt": "",
+    "ind": "",
+    "firm": ""
   }
 ]
