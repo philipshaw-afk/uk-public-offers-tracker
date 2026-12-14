@@ -1,16 +1,30 @@
 [
   {
-    "n": "80 Mile plc",
-    "s": "green",
-    "text": "Scheme document published. The Court Meeting and General Meeting are scheduled for 15 January 2027. The sanction hearing is expected to take place in the first half of 2027",
-    "date": "10 Dec 2026",
-    "time": "4:26 PM"
-  },
-  {
     "n": "Capricorn Energy plc",
     "s": "green",
-    "text": "Scheme sanctioned by the Court and is expected to become effective on 14 December 2026",
-    "date": "10 Dec 2026",
-    "time": "1:37 PM"
+    "text": "Deletion: scheme became effective",
+    "date": "14 Dec 2026",
+    "time": "7:00 AM"
+  },
+  {
+    "n": "Kore Potash plc",
+    "s": "red",
+    "text": "Update on formal sale process: two parties remain engaged and are conducting due diligence. The Government of the Republic of Congo has confirmed by letter that it will sign an amendment keeping the 2018 mining convention in force, which the company expects to help move the formal sale process forward",
+    "date": "14 Dec 2026",
+    "time": "7:00 AM"
+  },
+  {
+    "n": "Elixirr International plc",
+    "s": "red",
+    "text": "New addition: Non-binding indicative proposal from ICG Europe Fund IX regarding a possible offer, likely to be in cash. Discussions are ongoing. PUSU 8 January 2027",
+    "date": "11 Dec 2026",
+    "time": "2:02 PM"
+  },
+  {
+    "n": "Permanent TSB Group Holdings plc",
+    "s": "green",
+    "text": "PTSB and BAWAG have agreed that PTSB will appeal the High Court's decision declining to sanction the scheme, seeking a Court of Appeal judgment before 30 April 2027. BAWAG has agreed that PTSB may propose a one-off dividend of up to €0.06 per share, payable in addition to the €2.97 offer price if the scheme becomes effective",
+    "date": "11 Dec 2026",
+    "time": "10:15 AM"
   }
 ]
