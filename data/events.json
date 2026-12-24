@@ -1,5 +1,29 @@
 [
   {
+    "t": "Kenmare Resources plc",
+    "d": "24-12-2026",
+    "time": "7:00 AM",
+    "k": "Indicative offer",
+    "o": "IRH",
+    "c": "amber"
+  },
+  {
+    "t": "Imperial Brands plc",
+    "d": "24-12-2026",
+    "time": "7:00 AM",
+    "k": "Formal offer",
+    "o": "Altria",
+    "c": "green"
+  },
+  {
+    "t": "Andrada Mining Limited",
+    "d": "24-12-2026",
+    "time": "7:00 AM",
+    "k": "New offer period",
+    "o": "Huayou International Mining",
+    "c": "amber"
+  },
+  {
     "t": "Imperial Brands plc",
     "d": "23-12-2026",
     "time": "1:21 PM",
