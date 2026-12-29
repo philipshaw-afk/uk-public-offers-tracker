@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "n": "First Tin plc",
+    "s": "green",
+    "text": "Recommended cash offer by Metals X Limited of 16.5p per share",
+    "date": "20 Nov 2026",
+    "time": "7:00 AM"
+  },
+  {
+    "n": "Logistics Development Group plc",
+    "s": "amber",
+    "text": "Revised indicative proposal from Dbay Advisors Limited of 20p in cash and 5 pence in principal amount of non-convertible loan notes. PUSU deadline extended to 3 December 2026",
+    "date": "5 Nov 2026",
+    "time": "4:19 PM"
+  },
+  {
+    "n": "First Tin plc",
+    "s": "amber",
+    "text": "New addition: Indicative offer from Metals X Limited of 15p per share",
+    "date": "9 Oct 2026",
+    "time": "11:28 PM"
+  }
+]
