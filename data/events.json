@@ -11,9 +11,9 @@
     "t": "Imperial Brands plc",
     "d": "24-12-2026",
     "time": "7:00 AM",
-    "k": "Formal offer",
+    "k": "Indicative offer",
     "o": "Altria",
-    "c": "green"
+    "c": "amber"
   },
   {
     "t": "Andrada Mining Limited",
@@ -99,9 +99,9 @@
     "t": "First Tin plc",
     "d": "06-11-2026",
     "time": "10:31 AM",
-    "k": "Formal offer",
-    "o": "Firstcash Holdings",
-    "c": "green"
+    "k": "Indicative offer",
+    "o": "Metals X",
+    "c": "amber"
   },
   {
     "t": "Logistics Development Group plc",
