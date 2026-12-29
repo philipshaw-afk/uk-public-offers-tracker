@@ -76,7 +76,7 @@
     "d": "20-11-2026",
     "time": "7:00 AM",
     "k": "Formal offer",
-    "o": "Metals",
+    "o": "Metals X",
     "c": "green"
   },
   {
@@ -107,9 +107,9 @@
     "t": "Logistics Development Group plc",
     "d": "05-11-2026",
     "time": "4:19 PM",
-    "k": "Formal offer",
+    "k": "Indicative offer",
     "o": "Dbay Advisors",
-    "c": "green"
+    "c": "amber"
   },
   {
     "t": "Gresham House Energy Storage Fund plc",
@@ -156,7 +156,7 @@
     "d": "09-10-2026",
     "time": "11:28 PM",
     "k": "New offer period",
-    "o": "Metals",
+    "o": "Metals X",
     "c": "amber"
   },
   {
